@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    font-size: clamp(14px, 1rem, 18px);
+  }
+
+  textarea {
+    outline: none;
+    resize: vertical;
+  }
+
+  textarea::-webkit-resizer {
+    display: none;
+  }
+
+  input {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  /* Chrome, Safari, Edge */
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Firefox */
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+
+  hr {
+    border: 0;
+  }
+}

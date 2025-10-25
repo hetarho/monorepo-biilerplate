@@ -1,0 +1,1 @@
+export { useMyEntity } from "./useMyEntity";

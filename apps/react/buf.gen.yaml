@@ -1,0 +1,17 @@
+version: v2
+managed:
+  enabled: true
+plugins:
+  - local: protoc-gen-es
+    out: src/shared/lib/connect/gen
+    opt:
+      - target=ts
+  - local: protoc-gen-connect-query
+    out: src/shared/lib/connect/gen
+    opt:
+      - target=ts
+inputs:
+  - directory: .
+    paths:
+      - proto/src/external/react.proto
+      - proto/src/shared

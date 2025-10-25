@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package internal.service2;
+
+service Service2 {
+    rpc Method2 (Method2Request) returns (Method2Response);
+}
+
+message Method2Request {
+    string id = 1;
+}
+
+message Method2Response {
+    string id = 1;
+    string name = 2;
+}

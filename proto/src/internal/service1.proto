@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package internal.service1;
+
+import "src/shared/type.proto";
+
+service Service1 {
+    rpc Method1 (Method1Request) returns (Method1Response);
+}
+
+message Method1Request {
+    string id = 1;
+}
+
+message Method1Response {
+    string id = 1;
+    string age = 2;
+    type.MyType type = 3;
+}

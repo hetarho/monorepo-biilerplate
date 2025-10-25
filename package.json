@@ -1,0 +1,51 @@
+{
+  "name": "monorepo-boilerplate",
+  "version": "1.0.0",
+  "description": "My monorepo implementation",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "format:check": "turbo run format:check",
+    "clean": "turbo run clean",
+    "typecheck": "turbo run typecheck",
+    "// App specific shortcuts": "",
+    "flutter:dev": "cd apps/flutter && flutter run",
+    "react:dev": "turbo run dev --filter=react",
+    "express:dev": "turbo run dev --filter=express",
+    "express-bff:dev": "turbo run dev --filter=express-bff",
+    "proto:generate": "pnpm proto:generate:express && pnpm proto:generate:express-bff && pnpm proto:generate:react",
+    "proto:generate:express": "cd apps/express && buf generate",
+    "proto:generate:express-bff": "cd apps/express-bff && buf generate",
+    "proto:generate:react": "cd apps/react && buf generate"
+  },
+  "keywords": [
+    "monorepo",
+    "flutter",
+    "react",
+    "express"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.4",
+  "devDependencies": {
+    "@bufbuild/buf": "^1.59.0",
+    "@bufbuild/protoc-gen-es": "^2.10.0",
+    "@connectrpc/protoc-gen-connect-es": "^1.7.0",
+    "@connectrpc/protoc-gen-connect-query": "^2.2.0",
+    "@types/node": "^20.10.0",
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.4",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.10.0",
+    "@connectrpc/connect": "^2.1.0",
+    "@connectrpc/connect-express": "^2.1.0",
+    "@connectrpc/connect-node": "^2.1.0",
+    "@connectrpc/connect-query": "^2.2.0"
+  }
+}

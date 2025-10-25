@@ -1,0 +1,7 @@
+syntax = "proto3";
+package type;
+
+enum MyType {
+    ONE = 0;
+    TWO = 1;
+}
